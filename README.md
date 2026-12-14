@@ -1,22 +1,16 @@
 # Jack Felke
 
-AI engineer building practical agent tools, MCP servers, and multi-host Hermes systems. I use small, local-first utilities to remove friction from my own workflow, then open-source the pieces that may help other operators.
+I’m an AI engineer at [All Digital Rewards](https://github.com/alldigitalrewards), where I build software for incentive programs and AI assistants for the teams that run them.
 
-## Current personal tools and projects
+I build open-source tools to help developers understand what their models are doing, from GPU usage on a laptop to the cost of a long agent session.
 
-- **[lazyhermes](https://github.com/TerminalGravity/lazyhermes)** — Lazyssh-style launcher and fleet updater for selecting the correct Hermes profile or gateway across multi-user hosts.
-- **[lazyuser](https://github.com/TerminalGravity/lazyuser)** — Small terminal UI for filtering and switching Unix users from an administrative shell.
-- **[usability-heuristics-skills](https://github.com/TerminalGravity/usability-heuristics-skills)** — Ten agent skills that apply Nielsen’s usability heuristics to UI, CLI, APIs, jobs, migrations, configuration, and logs.
-- **[content-lens](https://github.com/TerminalGravity/content-lens)** — Tested pipeline for turning public media into canonical timelines and evidence-backed claims, quotes, actions, topics, and visual artifacts.
-- **[agent-history-mcp](https://github.com/TerminalGravity/agent-history-mcp)** — Read-only semantic search across local Claude Code, Hermes, and other agent-session stores.
-- **[ops-muster](https://github.com/TerminalGravity/ops-muster)** — Cross-host terminal standup covering Git hygiene, machine health, focus, and scheduled maintenance.
+## Selected projects
 
-## Selected open-source work
+- **[macpulse](https://github.com/TerminalGravity/tui/tree/main/examples/macpulse)** traces local models back to the macOS apps and Docker containers using them. I built this terminal monitor to spot stalled evaluations and track memory pressure.
+- **[Prefix Lab](https://github.com/TerminalGravity/prefix-lab)** shows how prompt caching affects inference costs. [Try the interactive demo](https://terminalgravity.github.io/prefix-lab/) to change a prompt and compare simulated costs across turns.
+- **[Agent History MCP](https://github.com/TerminalGravity/agent-history-mcp)** searches Claude Code and Hermes sessions by meaning. It computes embeddings locally and returns just the relevant excerpts.
+- **[Content Lens](https://github.com/TerminalGravity/content-lens)** aligns captions, speakers, and video frames on a timeline so readers can check a report against the original footage.
 
-- **[preflight](https://github.com/preflight-dev/preflight)** — Prompt preflight checks, cross-service context, session-history search, correction learning, and cost estimation.
-- **[cld-tmux](https://github.com/TerminalGravity/cld-tmux)** — Minimal remote SSH/tmux persistence and project-session wrapper for Claude Code.
-- **[vizcraft](https://github.com/TerminalGravity/vizcraft)** — Versioned tldraw workspace with an MCP interface, editable UI, persistence, themes, and tested collaboration features.
+I work primarily in **TypeScript and Python**, with PostgreSQL, Docker, and Google Cloud.
 
-Trading and operating-business systems live in their dedicated organizations rather than this personal incubator account: [tgv-trading](https://github.com/tgv-trading), [rinn-group](https://github.com/rinn-group), and [azvapevending](https://github.com/azvapevending).
-
-[GitHub](https://github.com/TerminalGravity) · [LinkedIn](https://www.linkedin.com/in/jack-f-59268b113/)
+[Connect on LinkedIn](https://www.linkedin.com/in/jack-f-59268b113/)
